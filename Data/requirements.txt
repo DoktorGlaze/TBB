@@ -1,3 +1,12 @@
+pandas
+streamlit
+altair
+python-dotenv
+gensim
+nltk
+scikit-learn
+numpy
+pillow
 plotly
 openai
 matplotlib
