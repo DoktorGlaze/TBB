@@ -1,0 +1,40 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Python egg
+*.egg-info/
+
+env/
+
+# Logs
+logs/
+*.log
+
+# Data files
+Data/*.csv
+Data/*.json
+
+# Word2vec models
+word2vec_model_desc_*
+
+# Ignore secrets
+secrets.json
+
+# Built distributions
+dist/
+build/
