@@ -6,6 +6,12 @@ import matplotlib.pyplot as plt
 from wordcloud import WordCloud
 import random
 import streamlit as st
+from dotenv import load_dotenv
+import os
+from pathlib import Path
+env_path = Path(__file__).resolve().parents[1] / '.env'
+load_dotenv(env_path)
+
 
 @st.cache_data(show_spinner=False, ttl=1800, max_entries=6)
 def word_counter(job_ads):
@@ -75,7 +81,7 @@ def bubble_chart(color_map, sentiment_count):
 def generate_rephrased_sentences(sentence, undvik, ordlista):
     import openai
     # Set up OpenAI API credentials
-    openai.api_key = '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'
+    openai.api_key = os.getenv("OPENAI_API_KEY")
 
     response = openai.Completion.create(
         engine='text-davinci-003',
